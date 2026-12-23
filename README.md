@@ -457,7 +457,7 @@ This stack is built and maintained by [Nightloom Development](https://nightloom-
 - **Monitoring and backups:** alerts and dashboards for your own workflows, more workers when the queue grows, help when an alert fires.
 - **Fixes:** lost executions, a queue that keeps growing, a full disk, a backup that stopped.
 
-The first piece of work is fixed-price, so you can judge it before the rest. After that it's $30/h. We reply within one business day. We don't sell uptime guarantees: this is one machine, see [Limits](#limits).
+The first piece of work is fixed-price, so you can judge it before the rest. After that it's $20/h. We reply within one business day. We don't sell uptime guarantees: this is one machine, see [Limits](#limits).
 
 Email unwinned@nightloom-dev.com with your current setup and what you want to change.
 
